@@ -1,62 +1,49 @@
-# 👋 Hi, I'm Durgesh Dutt Sharma
+# Hi, I'm Durgesh 👋
 
-🎓 B.Tech Computer Science Engineering (AI & ML)  
-📍 New Delhi, India  
+I'm a B.Tech Computer Science student specializing in **AI & Machine Learning**.  
+I enjoy building things that solve real problems using data, logic, and a bit of creativity.
 
-I am an aspiring **AI/ML & IT Engineer** passionate about building real-world, data-driven solutions.  
-I enjoy working on machine learning models, data analytics, computer vision, and scalable IT systems that solve practical problems.
+Most of my work revolves around machine learning, data analysis, and simple web tools.
+I like experimenting, learning by building, and improving my projects step by step.
 
 ---
 
-## 🚀 Areas of Interest
+## What I’m interested in
 - Artificial Intelligence & Machine Learning  
-- Data Science & Analytics  
+- Data analysis and visualization  
 - Computer Vision  
-- Explainable AI (XAI)  
-- IT Systems & Automation  
+- Explainable AI  
+- IT systems and automation  
 
 ---
 
-## 🛠️ Technical Skills
-**Programming & Tools:**  
-- Python, SQL, HTML  
-- Scikit-learn, TensorFlow, PyTorch  
-- OpenCV, Streamlit  
-- Power BI, Tableau, Excel  
-- Git & GitHub  
+## Things I work with
+- **Languages:** Python, SQL, HTML  
+- **Libraries & Tools:** Scikit-learn, TensorFlow, PyTorch, OpenCV  
+- **Visualization:** Power BI, Tableau, Excel  
+- **Others:** Streamlit, Git, GitHub  
 
 ---
 
-## 📌 Featured Projects
-- **PhishGuard – Intelligent URL Detector**  
-  ML-based phishing URL detection using Random Forest.
-
-- **Customer Segmentation with Power BI**  
-  K-Means clustering with interactive dashboards for customer personas.
-
-- **Enhanced Intrusion Detection System**  
-  ANN-based IDS with SMOTE and SHAP explainability, deployed via Streamlit.
-
-- **Leaf Health Classifier (CNN)**  
-  Plant disease detection using deep learning and computer vision.
-
-- **Automated OMR Evaluation System**  
-  OpenCV-based OMR detection with bulk processing and CSV export.
+## A few projects I’m proud of
+- **PhishGuard** – A machine learning project that detects phishing URLs  
+- **Customer Segmentation** – K-Means clustering with Power BI dashboards  
+- **Intrusion Detection System** – ANN-based IDS with explainability using SHAP  
+- **Leaf Health Classifier** – CNN model for plant disease detection  
+- **Automated OMR System** – OpenCV-based answer sheet evaluation  
 
 ---
 
-## 🎯 What I’m Working On
-- Building scalable AI/ML applications  
-- Improving model explainability and deployment skills  
-- Exploring IT systems used in real-world organizations  
+## What I’m currently doing
+- Improving my ML and data analytics skills  
+- Learning how to deploy and explain models better  
+- Exploring how technology is used in real-world organizations  
 
 ---
 
-## 📫 Connect With Me
-- **Email:** jetraydurgeshsharma@gmail.com  
-- **GitHub:** https://github.com/Night-E-ye  
-- **LinkedIn:** *(https://www.linkedin.com/in/durgesh-sharma-24bab825b)*  
+## Let’s connect
+- 📧 Email: jetraydurgeshsharma@gmail.com  
+- 💻 GitHub: https://github.com/Night-E-ye  
+- 🔗 LinkedIn: *(https://www.linkedin.com/in/durgesh-sharma-24bab825b)*  
 
----
-
-⭐ *Always learning, building, and contributing to meaningful technology.*
+Thanks for stopping by 🙂
